@@ -27,7 +27,7 @@ def bfs(graph, start):
     queue = deque([start])
 
     visited.add(start)
-    parent[start] = start   # <-- correction : la racine est son propre parent
+    parent[start] = start   # <--  la racine est son propre parent
                              #     (convention attendue par cycle.py::get_tree_path,
                              #      qui s'arrête quand parent[current] == current)
     distance[start] = 0
