@@ -6,12 +6,6 @@ Find and return the shortest cycle in an undirected graph using BFS from every v
 ## Graph Representation
 Adjacency List.
 
-## Responsibilities
-- Person 1: Graph representation and BFS.
-- Person 2: Cycle reconstruction and testing.
-
-## Agreed Interfaces
-
 ### graph.py
 - create_graph()
 - add_vertex()
